@@ -1,2 +1,2 @@
-Wwiki!
+Wiki!
 
