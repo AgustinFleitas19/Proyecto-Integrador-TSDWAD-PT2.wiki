@@ -5,26 +5,7 @@
 Se definió a Agustín Fleitas como Scrum Master.
 
 Se realizó una reunión entre todos los integrantes del grupo, para definir si continuábamos con el proyecto anterior, o si se comenzaba uno nuevo.
-También decidimos los requisitos de calidad e-commerce que integraríamos dentro del trabajo:
-En este Sprint serán:
-1. Información del Producto
-   - Descripción Básica
-     - Nombre
-     - Código
-     - Imagen (con posibilidad de ser ampliada)
-     - Precio
-     - Breve Descripción
-     - Disponibilidad
-       - Días de pasajes Disponibles
-       - Horarios de los Pasajes Disponibles
-       - Cantidad de Pasajes Disponibles
-       - Definir con cuánta anticipación se puede comprar un viaje
-2. Catálogo
-   - Definir los destinos según localidades, provincias de Argentina.
-3. Función para comparar viajes.
-   - Definir criterios de comparación.
-
- 
+También decidimos los requisitos de calidad e-commerce que integraríamos dentro del trabajo, detallados en la sección de [Product Backlog](https://github.com/AgustinFleitas19/Proyecto-Integrador-TSDWAD-PT2/wiki/REGISTRO-DE-CEREMONIAS-SCRUM/_edit#product-backlog)
 
 Se estableció continuar con el proyecto de viajes de turismo, por lo que revisamos lo que teníamos del anterior repositorio y se consensuaron los puntos a reforzar, corregir y rehacer._1_
 
@@ -39,6 +20,51 @@ División de tareas:
 
 Acordamos realizar estas tareas, para luego continuar con las correcciones y adaptaciones de frontend y backend de acuerdo al nuevo modelo de negocio._1_
 
+
+### Product Backlog
+
+1. Información del Producto
+   - Descripción Básica
+     - Nombre
+     - Código
+     - Imagen (con posibilidad de ser ampliada)
+     - Precio
+     - Breve Descripción
+     - Disponibilidad
+       - Días de pasajes Disponibles
+       - Horarios de los Pasajes Disponibles
+       - Cantidad de Pasajes Disponibles
+       - Definir con cuánta anticipación se puede comprar un viaje
+   - Catálogo
+     - Definir los destinos según localidades, provincias de Argentina.
+   - Función para comparar viajes.
+     - Definir criterios de comparación.
+
+2. Características de la Compra
+   - Venta on-line
+   - Información de pago (medios disponibles, comprobante de compra)
+   - Información de cancelación de compra
+   - 
+
+3. Características de almacen
+   - Ordenar el catálogo de los más buscados o visitados, a los menos.
+
+4. Políticas de Promoción
+   - Atracción por los productos
+     - Más vendidos
+     - Con mayor descuento
+     - Nuevos
+     - Tendencias
+   - Promoción en la venta
+     - Descuento en un producto específico
+     - Código de descuento para toda la compra (términos y condiciones, límite)
+     - Según la fidelidad en los pagos
+     - Regalando un producto con la compra
+   - Promoción por premios para atraer nuevos clientes
+     - Sorteo de viajes con baja rotación (menos vendidos)
+
+5. Mecanismos de búsqueda filtrando destinos
+
 ## DAILY SCRUM
 
 * 14 de abril del 2023
@@ -52,3 +78,17 @@ Acordamos realizar estas tareas, para luego continuar con las correcciones y ada
 * 26 de abril del 2023
 * 27 de abril del 2023
 * 28 de abril del 2023
+
+
+
+# SPRINT 1
+
+## Product Backlog
+
+1. Características de la Compra
+   - Carrito de compras
+   - Mecanismo de Compra Rápida
+   - Transacción Segura
+
+2. Características del Cliente
+   - Historia de los sitios que buscó, y los que compró para recomendaciones.
