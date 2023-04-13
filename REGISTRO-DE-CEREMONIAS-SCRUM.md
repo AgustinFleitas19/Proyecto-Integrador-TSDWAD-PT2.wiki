@@ -1,4 +1,6 @@
-# SPRINT PLANNING MEETING
+# SPRINT 0
+
+## SPRINT PLANNING MEETING
 
 Se definió a Agustín Fleitas como Scrum Master.
 
@@ -16,3 +18,27 @@ División de tareas:
 * Documentación IEEE830 con los Requisitos: Franco Zuliani, Aylen Fissore, Damian Bravo.
 
 Acordamos realizar estas tareas, para luego continuar con las correcciones y adaptaciones de frontend y backend de acuerdo al nuevo modelo de negocio._1_
+
+## DAILY SCRUM
+
+### 14 de abril del 2023
+
+### 17 de abril del 2023
+
+### 18 de abril del 2023
+
+### 19 de abril del 2023
+
+### 20 de abril del 2023
+
+### 21 de abril del 2023
+
+### 24 de abril del 2023
+
+### 25 de abril del 2023
+
+### 26 de abril del 2023
+
+### 27 de abril del 2023
+
+### 28 de abril del 2023
