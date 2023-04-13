@@ -1,18 +1,19 @@
 división de tareas:
 
 Agregar Issues, Historias de Usuario, Miles toné por sprint, Wiki con registro de ceremonias Sprint:
-Sofia bravo
-milagros leiva
-trini
+
+Sofia bravo,
+milagros leiva,
+trinidad benegas.
 
 
 Diagramas de clase, casos de uso, modelo de datos lógicos:
-rodrigo
-alex
-agustin ben
+rodrigo leiva,
+alex rodriguez,
+agustin bengolea.
 
 
 Documentación IEEE830 con los Requisitos:
-franco
-aylen
-damian bravo
+franco zuliani,
+aylen fissore,
+damian bravo.
