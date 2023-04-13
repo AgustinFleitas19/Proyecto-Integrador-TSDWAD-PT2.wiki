@@ -1,4 +1,4 @@
-división de tareas:
+División de tareas:
 
 Agregar Issues, Historias de Usuario, Miles toné por sprint, Wiki con registro de ceremonias Sprint:
 
