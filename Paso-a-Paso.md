@@ -1,5 +1,7 @@
 División de tareas:
-Roles: Scrum master: Agustin fleitas
+
+Roles: 
+Scrum master: Agustin fleitas.
 
 Agregar Issues, Historias de Usuario, Miles toné por sprint, Wiki con registro de ceremonias Sprint:
 
