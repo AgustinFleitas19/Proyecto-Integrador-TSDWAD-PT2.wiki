@@ -1,5 +1,6 @@
 integrantes del grupo:
-Aylen Vergara
+
+Aylen Vergara https://github.com/FissoreAylen
 
 Agustin Bengolea
 
@@ -9,10 +10,10 @@ trinidad benegas
 
 Alex Rodriguez
 
-agustin fleitas
+agustin fleitas https://github.com/AgustinFleitas19
 
-rodrigo leiva
+rodrigo leiva https://github.com/rodrileiv
 
-damian bravo
+damian bravo https://github.com/damianBRAVO
 
-sofia bravo
+sofia bravo https://github.com/SOFIA-BRAVO
