@@ -67,8 +67,12 @@ Acordamos realizar estas tareas, para luego continuar con las correcciones y ada
 
 ## DAILY SCRUM
 
-* 14 de abril del 2023
-* 17 de abril del 2023
+* 14 de abril del 2023:
+Se dividieron tareas entre miembros del equipo y se decidió orden de prioridad de tareas para cumplir con el sprint 0. 
+
+* 17 de abril del 2023:
+Se revisó complejidad del proyecto y se plantearon potenciales plantillas del sitio.
+
 * 18 de abril del 2023
 * 19 de abril del 2023
 * 20 de abril del 2023
