@@ -75,7 +75,10 @@ Se revisó complejidad del proyecto y se plantearon potenciales plantillas del s
 
 * 18 de abril del 2023
 * 19 de abril del 2023
-* 20 de abril del 2023
+
+* 20 de abril del 2023:
+Se mostraron y pusieron en común los avances en las tareas, en especial los diagramas de clases y casos de uso. Se creó grupo de discord para una mejor organización  del grupo. Se planteó la idea de determinar días especifícos para trabajar en Front y Backend. 
+
 * 21 de abril del 2023
 * 24 de abril del 2023
 * 25 de abril del 2023
