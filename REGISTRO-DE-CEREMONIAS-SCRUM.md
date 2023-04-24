@@ -80,15 +80,21 @@ Se revisó complejidad del proyecto y se plantearon potenciales plantillas del s
 Se mostraron y pusieron en común los avances en las tareas, en especial los diagramas de clases y casos de uso. Se creó grupo de discord para una mejor organización  del grupo. Se planteó la idea de determinar días especifícos para trabajar en Front y Backend. 
 
 * 21 de abril del 2023
-* 24 de abril del 2023
+
+
+
+
+# SPRINT 1
+## SPRINT PLANNING MEETING
+* 24 de abril del 2023: Cada developer creará su rama individual y se subirá progreso relativamente estable a las ramas Frontend o Backend respectivamente. Se determinaron días de encuentro del equipo Frontend y Backend para trabajar en equipo. 
+
+## DAILY SCRUM
+
 * 25 de abril del 2023
 * 26 de abril del 2023
 * 27 de abril del 2023
 * 28 de abril del 2023
 
-
-
-# SPRINT 1
 
 ## Product Backlog
 
