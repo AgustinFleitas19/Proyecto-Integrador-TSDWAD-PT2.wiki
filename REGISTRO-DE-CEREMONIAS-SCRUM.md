@@ -90,10 +90,16 @@ Se mostraron y pusieron en común los avances en las tareas, en especial los dia
 
 ## DAILY SCRUM
 
-* 25 de abril del 2023
-* 26 de abril del 2023
-* 27 de abril del 2023
-* 28 de abril del 2023
+
+* 26 de abril del 2023:
+En la reunión del equipo Frontend se dividieron las tareas y cada integrante tiene a cargo el desarrollo de un componente.
+Agus: HOME
+Darian: Login
+Rodri: Registro
+Trini: Dashboard
+
+3 de mayo del 2023:
+Se reune todo el equipo para analizar avances tanto del Frontend como del Backend. Se determina que el progreso de cada integrante se suba a sus ramas individuales para luego subirse a rama Frontend o Backend antes de subirse a la rama main.
 
 
 ## Product Backlog
