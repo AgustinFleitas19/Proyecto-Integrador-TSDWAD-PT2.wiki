@@ -98,7 +98,7 @@ Darian: Login
 Rodri: Registro
 Trini: Dashboard
 
-3 de mayo del 2023:
+* 3 de mayo del 2023:
 Se reune todo el equipo para analizar avances tanto del Frontend como del Backend. Se determina que el progreso de cada integrante se suba a sus ramas individuales para luego subirse a rama Frontend o Backend antes de subirse a la rama main.
 
 
