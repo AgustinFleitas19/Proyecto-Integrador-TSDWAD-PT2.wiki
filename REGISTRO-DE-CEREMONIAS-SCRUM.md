@@ -108,7 +108,7 @@ Se reune todo el equipo para analizar avances tanto del Frontend como del Backen
 
 # SPRINT 3
 ## SPRINT PLANNING MEETING
-## Daily Scrum
+## DAILY SCRUM
 
 
 
