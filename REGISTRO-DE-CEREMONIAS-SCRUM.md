@@ -103,7 +103,14 @@ Se reune todo el equipo para analizar avances tanto del Frontend como del Backen
 
 # SPRINT 2
 ## SPRINT PLANNING MEETING
-15/5/2023: El equipo Frontend se comentó sobre la complejidad del sprint. Se plantearon los servicios que nuestra web necesita y se comentó cómo dividir las tareas.
+15/5/2023: El equipo Frontend comentó sobre la complejidad del sprint. Se plantearon los servicios que nuestra web necesita y se comentó cómo dividir las tareas.
+17/05/2023: Se dividieron las tareas a las que se dedicara cada integrante en este sprint, se puede ver en el tablero Kanban
+
+# SPRINT 3
+## SPRINT PLANNING MEETING
+## Daily Scrum
+
+
 
 
 ## Product Backlog
