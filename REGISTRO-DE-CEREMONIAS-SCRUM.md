@@ -65,6 +65,15 @@ Acordamos realizar estas tareas, para luego continuar con las correcciones y ada
 
 5. Mecanismos de búsqueda filtrando destinos
 
+
+6. Características de la Compra
+   - Carrito de compras
+   - Mecanismo de Compra Rápida
+   - Transacción Segura
+
+7. Características del Cliente
+   - Historia de los sitios que buscó, y los que compró para recomendaciones.
+
 ## DAILY SCRUM
 
 * 14 de abril del 2023:
@@ -113,12 +122,4 @@ Se reune todo el equipo para analizar avances tanto del Frontend como del Backen
 
 
 
-## Product Backlog
 
-1. Características de la Compra
-   - Carrito de compras
-   - Mecanismo de Compra Rápida
-   - Transacción Segura
-
-2. Características del Cliente
-   - Historia de los sitios que buscó, y los que compró para recomendaciones.
