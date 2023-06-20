@@ -121,6 +121,16 @@ Se reune todo el equipo para analizar avances tanto del Frontend como del Backen
 ## DAILY SCRUM
 * .....
 
+# Observaciones Finales
+La primera etapa de nuestro proyecto la iniciamos con mucho entusiasmo, sin embargo, en los últimos sprints sufrimos baja de rendimiento. Aunque la mayoría manifestaba intenciones de seguir colaborando, un sentimiento común fue sentirnos abrumados por los plazos de entrega que nos limitaba absorber la información y asimilar información en terceras fuentes que nos permitiera comprender lo que se nos estaba solicitando. Este sentimiento se vio agigantado, en algunos casos, por la falta de docentes, como programación web. Estas circumstancias contribuyeron a la baja de varios compañeros. Nuestro sitio permite:
+* Registro y, por tanto, creación de nuevos usuarios
+* Inicio y cierre de sesión
+* El administrador puede leer, actualizar y borrar usuarios
+* El administrador puede crear, leer, actualizar y borrar productos
+* El usuario puede ver catalogo de productos
+* El usuario registrado puede reservar productos
+* El usuario registrado puede editar su perfil
+
 
 
 
